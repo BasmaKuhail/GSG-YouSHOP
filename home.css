@@ -1,0 +1,33 @@
+#black-header{
+    background-color: rgb(46, 46, 46);
+    color: white;
+    display: flex;
+    justify-content: left;
+    
+}
+h3{
+    font-size: small;
+    font-weight: lighter;
+}
+
+#group1{
+    display: flex;
+    justify-content: left;
+}
+#group2{
+    display: flex;
+    justify-content: right;
+}
+.item{
+    display: flex;
+    margin: 1%;
+}
+
+#main-header{
+    display: flex;
+    justify-content: left;
+}
+#catogories{
+    display: flex;
+    justify-content: left;
+}
