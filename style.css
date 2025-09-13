@@ -2,7 +2,7 @@
   --orange: #f7941d;
   --dark-gray: #222222;
   --medium-dark-gray:#515151;
-  --light-gray: #999999cb;
+  --light-gray: #acacaccb;
   --white: #ffffff;
   --black: #000000;
   --gray: #ababab;
@@ -19,6 +19,10 @@ body{
     color:var(--medium-dark-gray);
     background-color: var(--x-light-gray);
     font-family: 'Poppins', sans-serif;
+}
+body .main-body .main-body-nav{
+    display: flex;
+    gap:20px;
 }
 ul{
     list-style: none;    
@@ -168,6 +172,10 @@ a{
     font-size:12px;
     color: var(--light-gray);
     font-family: 'Poppins', sans-serif;
+
+}
+.main-body .main-p{
+    margin-top: 20px;
 }
 .main-body h3{
     font-family: 'Poppins', sans-serif;
@@ -222,7 +230,6 @@ a:active{
     margin: 0 0 15px 20px;
 }
 .main-body .sidebar-extra .product-tag .products .product{
-    
     width:fit-content;
     border: var(--light-gray) 1px solid;
     border-radius: 20px;
@@ -245,6 +252,133 @@ a:active{
 .main-body .sidebar-extra .product-tag .products .product a:active{
     color: var(--orange) !important;
 
+}
+/* main screen cards */
+
+.main-body .main-screen .cards .card img{
+    width: 15vw;
+    height: auto;
+}
+.main-body .main-screen .cards{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--white);
+    margin-bottom: 40px;
+
+}
+.main-body .main-screen .cards .card{
+    padding:15px;
+}
+.main-body .main-screen .cards .card .title, 
+.main-body .main-screen .cards .card .price{
+    color: var(--dark-gray);
+    margin:10px 0 0 0 ;
+    font-size: 14px;
+}
+.main-body .main-screen .cards .card .price{
+    font-weight: bold;
+}
+.main-body .main-screen .cards .card .title, 
+.main-body .main-screen .cards .card .price,
+.main-body .main-screen .cards .card .stars{
+    margin:  0  0 0 20px;
+}
+.main-body .main-screen .cards .card .stars{
+    color: var(--yellow);
+}
+.main-body .main-screen .starter{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 30px;
+}
+.main-body .main-screen .starter .icon{
+    color: var(--light-gray);
+}
+.main-body .main-screen .starter .icon:hover{
+    color: var(--orange);
+}
+.main-body .main-screen .starter .text{
+    font-size: 14px;
+}
+.main-body .main-screen .starter .main-starter{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.main-body .main-screen .starter .main-starter{
+    font-size: 14px;
+}
+.main-body .main-screen .starter .main-starter .sort {
+   width:fit-content;
+    border: var(--light-gray) 1px solid;
+    border-radius: 20px;
+    padding: 10px 15px 10px 15px;
+    font-size: 14px;
+    align-items: center;
+    background-color: var(--white);
+}
+
+/* show more */
+.main-body .show-more{
+    border:solid var(--light-gray) 1px;
+    padding: 15px;
+    background-color: var(--white);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--gray);
+}
+.main-body .show-more p{
+    color: var(--gray);
+    font-size: 14px;
+}
+.main-body .show-more:hover{
+    color: var(--dark-gray);
+}
+
+/* numbers count */
+.main-body .numbers .items{
+    display: flex;
+    gap:10px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+.main-body .numbers .items .item-number{
+    background-color: var(--white);
+    padding:10px;
+    border:solid var(--light-gray) 1px;
+}
+.main-body .numbers .items .item-number:hover{
+    background-color: var(--orange);
+    color: var(--white);
+}
+/* most search keywords */
+.keywords{
+    border-top: 1px solid var(--light-gray);
+    padding:  40px 0 40px 0;
+    background-color:#d6d6d6b2;
+}
+.keywords .main-items{
+    padding-top: 20px;
+}
+.keywords .main-items .main-item{
+    display: flex;
+    gap: 10px;
+    color: var(--medium-dark-gray);
+    font-size: 13px;
+    margin-top: 10px;
+}
+.keywords .main-items .main-item p{
+    font-weight: bold;
+}
+.keywords .main-items .main-item .items{
+    display: flex;
+    gap: 10px;
 }
 @media only screen  and (max-width: 600px) {
    
