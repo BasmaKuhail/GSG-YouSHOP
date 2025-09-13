@@ -220,7 +220,6 @@ a:active{
     font-size: 14px;
     align-items: center;
     margin: 15px;
-    /* width:fit-content; */
     gap: 50px;
 }
 .sidebar .sidebar-sections .section .clear{
@@ -254,7 +253,6 @@ a:active{
 
 }
 /* main screen cards */
-
 .main-body .main-screen .cards .card img{
     width: 15vw;
     height: auto;
@@ -306,8 +304,6 @@ a:active{
     display: flex;
     gap: 10px;
     align-items: center;
-}
-.main-body .main-screen .starter .main-starter{
     font-size: 14px;
 }
 .main-body .main-screen .starter .main-starter .sort {
@@ -379,6 +375,61 @@ a:active{
 .keywords .main-items .main-item .items{
     display: flex;
     gap: 10px;
+}
+
+/* footer 1 */
+footer .first-fotter{
+    background-color: var(--dark-gray);
+    color: var(--white);
+}
+footer .first-fotter .groups{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 50px;
+}
+footer .first-fotter .groups .group .items{
+    margin-top: 20px;
+}
+footer .first-fotter .groups .group .items .item a,
+footer .first-fotter .groups .group .items .item{
+    margin-bottom: 10px;
+    color: rgb(218, 218, 218);
+}
+footer .first-fotter .groups .group .items .item p{
+    max-width: 30ch;
+}
+footer .first-fotter .groups .group .items .input input{
+    padding:10px;
+    border-radius: 20px 0 0 20px ;
+    margin-top: 10px;
+    border: none;
+    padding-left: 20px;
+}
+footer .first-fotter .groups .group .items .input button{
+    background-color: var(--orange);
+    padding: 0 20px 0 20px  ;
+    margin-top: 10px;
+
+    border-radius: 0 20px 20px 0;
+    color: var(--white);
+    border: none;
+}
+footer .first-fotter .groups .group .items .input{
+    display: flex;
+}
+
+footer .last-footer{
+    background-color: var(--black);
+    padding: 10px;
+}
+footer .last-footer .items{
+    display: flex;
+    justify-content: space-between;
+}
+footer .last-footer .items .payment{
+    display: flex;
+    gap: 5px;
 }
 @media only screen  and (max-width: 600px) {
    
