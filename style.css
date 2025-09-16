@@ -479,15 +479,8 @@ body .main-body .main-body-nav{
         --small:  clamp(0.85rem, 1vw, 0.95rem);   /* ~13.6px → 15px */
         --medium: clamp(1rem, 1.5vw, 1.125rem);   /* ~16px → 18px */
     }
-    /* remove black header */
-   #black-header{
-        display: none;
-    }
-    /* main-header */
-    #description{
-        display: none;
-    }
-    #days{
+    /* hide some items */
+    .main-body .numbers, .keywords, #black-header, #description, #days, footer .last-footer .items .item .payment, .sidebar{
         display: none;
     }
     body .main-body .main-body-nav{
@@ -533,7 +526,25 @@ body .main-body .main-body-nav{
     .main-body .main-screen .cards{
         align-items: center;
     }
-
+    .main-body .show-more{
+        width: 70%;
+        justify-content: center;
+    }
+    /* footers */
+    footer .first-fotter .groups{
+        flex-direction: column !important;
+        align-items: center;
+    }
+    footer .first-fotter .groups .group ul.items{
+        text-align: center; /* center text inside ul */
+        padding: 0;
+    }
+    footer .first-fotter .groups .group h3 {
+        text-align: center;
+    }
+    footer .first-fotter .groups .group ul.items .icons{
+        justify-content: center;
+    }
 }
 /* tablet screen */
 @media (min-width: 601px) and (max-width: 1024px)  {
@@ -587,7 +598,6 @@ body .main-body .main-body-nav{
     background-color: var(--white);
     margin-bottom: 30px;
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
     gap: 10px;
