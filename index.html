@@ -173,7 +173,7 @@
                                 <input type="range" id="min" min="0" max="1000" value="200" step="10">
                                 <input type="range" id="max" min="0" max="1000" value="800" step="10">
                             </div>
-                            <p>Price: <span id="output"></span></p>
+                            <nav class="price-text"><p class="price">Price: </p><span id="output">$55-$5000</span></nav>
                             </details>
                         </li>
                         <li class="all-sections section">
@@ -263,13 +263,14 @@
                             </li>
                         </ul>
                         <ul class="main-starter">
-                            <li class="sort">
-                                <details>
-                                    <summary>Sort by:</summary>
-                                    <p class="selected-text">price low to high</p>
-                                    <p class="selected-text">price low to high</p>
-                                    <p class="selected-text">price low to high</p>
-                                </details>
+                            <li class="sort-dropdown">
+                                <label for="sort">Sort by:</label>
+                                <select id="sort">
+                                    <option value="low-high">Price low to high</option>
+                                    <option value="high-low">Price high to low</option>
+                                    <option value="newest">Newest arrivals</option>
+                                    <option value="rating">Top rated</option>
+                                </select>
                             </li>
                         </ul>
                     </nav>
